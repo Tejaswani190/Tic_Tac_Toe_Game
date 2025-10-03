@@ -1,0 +1,114 @@
+.container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  min-height: 100vh;
+  background:#d1f0f0;
+}
+
+.title {
+  font-size: 3rem;
+  margin-bottom: 20px;
+}
+
+.title span {
+  color: #fc073cfd;
+}
+
+.board {
+  display: grid;
+  grid-template-columns: repeat(3, 100px);
+  grid-template-rows: repeat(3, 100px);
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.boxes {
+  width: 100px;
+  height: 100px;
+  background: #fff;
+  border: 2px solid #333;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: transform 0.2s ease;
+}
+
+.boxes:hover {
+  transform: scale(1.05);
+}
+
+.boxes img {
+  width: 60%;
+  height: 60%;
+}
+
+.reset {
+  padding: 10px 20px;
+  background: #ff4b5c;
+  border: none;
+  color: #fff;
+  font-size: 1rem;
+  font-weight: bold;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.reset:hover {
+  background: #502729;
+  border-radius: 100px;
+}
+
+/* 🎉 Winner message style */
+.winner-message {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 80vh;
+  width: 100%;
+  text-align: center;
+  animation: fadeIn 0.8s ease-in-out;
+}
+
+.winner-message h2 {
+  font-size: 2rem;
+  color: #22d44c;
+  margin-bottom: 20px;
+}
+
+.winner-message h2 span {
+  color: #ff4b5c;
+}
+
+.winner-message button {
+  padding: 10px 20px;
+  background: #007bff;
+  border: none;
+  color: #fff;
+  font-size: 1rem;
+  font-weight: bold;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.winner-message button:hover {
+  background: #0056b3;
+}
+
+/* Fade In Animation */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: scale(0.9);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
